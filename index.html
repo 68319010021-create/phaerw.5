@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Footer Example</title>
+
+<style>
+/* Footer */
+footer{
+    background-color:#222;
+    color:white;
+    padding:30px 20px;
+}
+
+.footer-container{
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.footer-box{
+    flex:1;
+    min-width:250px;
+}
+
+.footer-box h3{
+    margin-bottom:15px;
+    border-bottom:2px solid #fff;
+    display:inline-block;
+    padding-bottom:5px;
+}
+
+.footer-box ul{
+    list-style:none;
+    padding:0;
+}
+
+.footer-box ul li{
+    margin:8px 0;
+}
+
+.footer-box ul li a{
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+/* Hover Effect */
+.footer-box ul li a:hover{
+    color:#ffd700;
+    padding-left:5px;
+}
+
+.copyright{
+    text-align:center;
+    margin-top:20px;
+    border-top:1px solid #555;
+    padding-top:15px;
+}
+
+/* Responsive สำหรับมือถือ */
+@media (max-width:768px){
+    .footer-container{
+        flex-direction:column;
+        text-align:center;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<!-- Footer -->
+<footer>
+    <div class="footer-container">
+
+        <!-- ข้อมูลหน่วยงาน -->
+        <div class="footer-box">
+            <h3>เกี่ยวกับหน่วยงาน</h3>
+            <p>
+                ร้านขนมหวานและชานมไข่มุก
+                ให้บริการขนมและเครื่องดื่มคุณภาพ
+                สดใหม่ทุกวัน
+            </p>
+        </div>
+
+        <!-- เมนูเว็บไซต์ -->
+        <div class="footer-box">
+            <h3>เมนูเว็บไซต์</h3>
+            <ul>
+                <li><a href="#">หน้าแรก</a></li>
+                <li><a href="#">เกี่ยวกับเรา</a></li>
+                <li><a href="#">ขนมหวาน</a></li>
+                <li><a href="#">น้ำชานมไข่มุก</a></li>
+                <li><a href="#">ติดต่อ</a></li>
+            </ul>
+        </div>
+
+        <!-- ช่องทางการติดต่อ -->
+        <div class="footer-box">
+            <h3>ติดต่อเรา</h3>
+            <p>ชื่อ: พิมพ์ธนัฏชา แฝงราช</p>
+            <p>โทร: 0865423XXX</p>
+            <p>Email: example@gmail.com</p>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        © 2026 ร้านขนมหวานและชานมไข่มุก
+    </div>
+</footer>
+
+</body>
+</html>
